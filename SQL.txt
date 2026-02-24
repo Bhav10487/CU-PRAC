@@ -1,0 +1,6 @@
+SELECT * FROM table;
+SELECT name FROM students;
+INSERT INTO table VALUES();
+UPDATE table SET column=value;
+DELETE FROM table WHERE id=1;
+CREATE TABLE demo(id INT);
